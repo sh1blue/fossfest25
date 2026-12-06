@@ -22,7 +22,7 @@ What is Foss fest?
             <p className='text-jblue font-jfont font-bold text-center mb-6 text-4xl md:text-9xl'>What is <span className='text-joranage'>Foss fest?</span></p>
             </div>
             <p className="max-w-xl text-center text-lg md:text-xl text-black mx-auto">
-Whether you &apos;re a seasoned developer, a curious student, a UI/UX designer, or simply someone passionate about the power of open-source technology, FOSS Fest &apos;25 is for you.
+Whether you &apos;re a seasoned developer, a curious student, a UI/UX designer, or simply someone passionate about the power of open-source technology, FOSS Fest 27 is for you.
 
 Come to learn, stay to build. Join us for two unforgettable days of community, code, and creation!            </p>
            
