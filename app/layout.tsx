@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Foss Fest 25",
+  title: "FOSS FEST 27",
   description: "A festival for open minded peeps",
 };
 
